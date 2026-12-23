@@ -5,19 +5,19 @@ const titleupdate = document.getElementById('titleupdate');
 const addbtn = document.getElementById('addbtn');
 const updatebtn = document.getElementById('updatebtn')
 
-let todoarr = [];
 
-// let todoarr = [
-//     {
-//         todoItem: 'Java',
-//         todoId : 123
-//     },
-//     {
-//         todoItem: 'Angular',
-//         todoId : 124
-//     }
-// ]
-// localStorage.setItem('todoarr',JSON.stringify(todoarr))
+
+let todoarr = [
+    {
+        todoItem: 'Java',
+        todoId : 123
+    },
+    {
+        todoItem: 'Angular',
+        todoId : 124
+    }
+]
+localStorage.setItem('todoarr',JSON.stringify(todoarr))
 
 if (localStorage.getItem('todoarr')) {
     todoarr = JSON.parse(localStorage.getItem('todoarr'))
